@@ -1,0 +1,86 @@
+/* CrowRules Memorials — cinematic photographic layer */
+:root{
+  --gold:#b99a61;--gold2:#ead4a5;--ivory:#f3efe7;
+  --photo-shadow:rgba(5,8,12,.76);
+}
+body{
+  background:#0b0e12;
+  background-image:radial-gradient(ellipse at 50% 0%,rgba(49,58,69,.22),transparent 58%);
+}
+.site-header{
+  background:rgba(10,12,16,.94);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+.hero{
+  min-height:min(780px,calc(100svh - 76px));
+  background-image:
+    linear-gradient(90deg,rgba(5,8,12,.91) 0%,rgba(7,10,15,.69) 48%,rgba(7,10,15,.20) 100%),
+    linear-gradient(0deg,rgba(7,9,13,.48),transparent 55%),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2400&q=88");
+  background-position:center,center,center 52%;
+  background-size:cover;
+  border-bottom:1px solid rgba(230,201,142,.22);
+}
+.hero:after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 65%,rgba(7,9,13,.36));
+}
+.hero-content{max-width:760px}
+.hero h1{letter-spacing:-.035em;text-shadow:0 4px 35px #0008}
+.hero .lead{max-width:620px;text-shadow:0 2px 16px #000}
+.raven-mark{
+  right:clamp(20px,8vw,130px);top:12%;
+  color:rgba(245,235,215,.16);
+  font-size:clamp(120px,18vw,245px);
+  text-shadow:0 8px 48px #0008;
+}
+.page-hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  background-image:
+    linear-gradient(90deg,rgba(7,10,14,.91),rgba(9,12,17,.66) 62%,rgba(9,12,17,.42)),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=85");
+  background-position:center,center 48%;
+  background-size:cover;
+}
+.page-hero:after{
+  content:"";position:absolute;z-index:-1;inset:0;
+  background:linear-gradient(0deg,rgba(9,11,15,.45),transparent 65%);
+}
+.sanctuary{
+  background-image:
+    linear-gradient(90deg,rgba(12,14,18,.88),rgba(12,14,18,.58)),
+    url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=85");
+  background-size:cover;background-position:center 54%;
+  border-top:1px solid rgba(230,201,142,.12);
+  border-bottom:1px solid rgba(230,201,142,.12);
+}
+.wing-card{
+  position:relative;overflow:hidden;
+  background:linear-gradient(145deg,rgba(37,42,49,.92),rgba(15,18,23,.96));
+  border-color:rgba(230,201,142,.15);
+}
+.wing-card:after{
+  content:"";position:absolute;inset:auto 0 0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  opacity:.65;
+}
+.three-grid article{background:linear-gradient(145deg,rgba(31,35,42,.92),rgba(17,19,24,.96))}
+.closing{
+  background-image:
+    linear-gradient(110deg,rgba(12,16,22,.92),rgba(18,17,17,.86)),
+    url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=2000&q=85");
+  background-position:center;background-size:cover;
+}
+.button{transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.button:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
+  outline:2px solid var(--gold2);outline-offset:3px;
+}
+@media(max-width:700px){
+  .hero{min-height:640px;padding-top:70px;padding-bottom:70px;background-position:center,center,58% center}
+  .hero:after{background:linear-gradient(90deg,rgba(5,8,12,.25),rgba(5,8,12,.08)),linear-gradient(0deg,rgba(7,9,13,.45),transparent 70%)}
+  .raven-mark{right:5%;top:8%;font-size:120px}
+  .page-hero{background-position:center,58% center}
+}
+@media(prefers-reduced-motion:reduce){.button{transition:none}}
